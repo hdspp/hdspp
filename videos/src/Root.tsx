@@ -1,24 +1,25 @@
 import {Composition} from 'remotion';
-import {Tema01, TEMA01_DURATION} from './tema01/Tema01';
-import {AdvientoB01, ADVIENTO_B01_DURATION} from './advientoB01/AdvientoB01';
+import {Video} from './plantilla/Video';
+import {FPS, duracionTotal, lineaDeTiempo} from './plantilla/linea';
+import {medidas} from './plantilla/medidas';
+import {temas} from './temas';
+
+/** tema01 → Tema01 */
+const nombreComposicion = (id: string) => id[0].toUpperCase() + id.slice(1);
 
 export const RemotionRoot: React.FC = () => (
   <>
-  <Composition
-    id="Tema01"
-    component={Tema01}
-    durationInFrames={TEMA01_DURATION}
-    fps={30}
-    width={1920}
-    height={1080}
-  />
-  <Composition
-    id="AdvientoB01"
-    component={AdvientoB01}
-    durationInFrames={ADVIENTO_B01_DURATION}
-    fps={30}
-    width={1080}
-    height={1920}
-  />
+    {temas.map(({tema, voces}) => (
+      <Composition
+        key={tema.id}
+        id={nombreComposicion(tema.id)}
+        component={Video}
+        defaultProps={{tema, voces}}
+        durationInFrames={duracionTotal(lineaDeTiempo(tema, voces))}
+        fps={FPS}
+        width={medidas[tema.formato].ancho}
+        height={medidas[tema.formato].alto}
+      />
+    ))}
   </>
 );

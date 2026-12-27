@@ -4,7 +4,9 @@
   "description": "",
   "scripts": {
     "studio": "remotion studio src/index.ts",
-    "render": "remotion render src/index.ts Tema01 out/tema-01-en-el-principio.mp4"
+    "comprobar": "node scripts/comprobar.mjs",
+    "tipos": "tsc --noEmit",
+    "render": "remotion render src/index.ts"
   },
   "keywords": [],
   "author": "",

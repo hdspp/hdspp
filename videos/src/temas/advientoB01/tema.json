@@ -1,0 +1,109 @@
+{
+  "id": "advientoB01",
+  "titulo": "«Velad»",
+  "pie": "I Domingo de Adviento · Ciclo B",
+  "formato": "vertical",
+  "ambiente": "adviento",
+  "escenas": [
+    {
+      "id": "title",
+      "tipo": "portada",
+      "antetitulo": "I Domingo de Adviento · B",
+      "subtitulo": "Mc 13,33-37",
+      "dibujo": "corona-adviento",
+      "voz": "Primer domingo de Adviento. Velad."
+    },
+    {
+      "id": "casa",
+      "tipo": "dibujo",
+      "dibujo": "viaje",
+      "rotulo": "La casa",
+      "pantalla": "El Señor se fue, pero la casa sigue siendo suya.",
+      "ref": "Mc 13,34",
+      "voz": "Jesús cuenta la historia de un hombre que se va de viaje. Deja su casa, reparte el trabajo, y pide al portero que vele. No dice cuándo volverá. Esa es toda la tensión del Evangelio de hoy: el Señor se fue, pero la casa sigue siendo suya."
+    },
+    {
+      "id": "velar",
+      "tipo": "dibujo",
+      "dibujo": "lampara",
+      "rotulo": "Velar",
+      "pantalla": "Velar no es asustarse. Es tener la mirada en otra parte.",
+      "ref": "«¡Ven, Señor Jesús!» · Ap 22,20",
+      "voz": "Velar no es asustarse. Es tener la mirada en otra parte. El que vela no se instala del todo en este mundo, porque sabe que la casa no es suya, y que el dueño viene. Por eso la Iglesia no dice: ojalá no venga todavía. Sino: ¡Ven, Señor Jesús!"
+    },
+    {
+      "id": "cielo",
+      "tipo": "dibujo",
+      "dibujo": "cielo-rasgado",
+      "rotulo": "La súplica",
+      "pantalla": "«¡Ojalá rasgases el cielo y bajases!»",
+      "ref": "Is 63,19",
+      "voz": "Isaías pone en nuestra boca la oración del que espera: ¡Ojalá rasgases el cielo y bajases! Pero también confiesa: todos éramos impuros, nuestra justicia era un paño manchado."
+    },
+    {
+      "id": "arcilla",
+      "tipo": "dibujo",
+      "dibujo": "alfarero",
+      "rotulo": "Sin méritos",
+      "pantalla": "El que espera al Señor se presenta como arcilla en manos del alfarero.",
+      "ref": "cf. Is 64,5",
+      "voz": "El que espera al Señor no se presenta con méritos. Se presenta como arcilla en manos del alfarero."
+    },
+    {
+      "id": "fiel",
+      "tipo": "dibujo",
+      "dibujo": "amanecer",
+      "rotulo": "Lo radical",
+      "pantalla": "No velamos para ganarnos su venida. Él viene porque es fiel.",
+      "ref": "1 Co 1,9",
+      "calidez": 0.4,
+      "voz": "Aquí está lo radical. No velamos para ganarnos la venida del Señor. Él viene porque es fiel. Fiel es Dios, el cual os llamó a la comunión con su Hijo."
+    },
+    {
+      "id": "don",
+      "tipo": "dibujo",
+      "dibujo": "regalo",
+      "rotulo": "El don",
+      "pantalla": "La salvación es un regalo, no un premio al esfuerzo.",
+      "ref": "Ef 2,8-9",
+      "calidez": 0.45,
+      "voz": "Pablo dice a los corintios: no carecéis de ningún don. Todo lo que necesitamos para esperarlo ya nos fue dado. La salvación es un regalo, no un premio al esfuerzo."
+    },
+    {
+      "id": "puerta",
+      "tipo": "dibujo",
+      "dibujo": "puerta-abierta",
+      "rotulo": "La puerta abierta",
+      "pantalla": "Las buenas obras no compran su venida: son la casa en orden de quien sabe que el dueño llega.",
+      "calidez": 0.35,
+      "voz": "Por eso la vigilancia no es una tensión nerviosa. Es la libertad de quien ha recibido todo gratis, y vive con la puerta abierta. Las buenas obras no compran la venida del Señor: son la casa en orden de quien sabe que el dueño llega."
+    },
+    {
+      "id": "sueno",
+      "tipo": "dibujo",
+      "dibujo": "vigilias",
+      "rotulo": "El sueño",
+      "pantalla": "El sueño del que habla Jesús es el de quien se acostumbra.",
+      "ref": "Mc 13,35",
+      "calidez": 0.1,
+      "voz": "El sueño del que habla Jesús es el de quien se acostumbra. Dice que espera al Señor, pero organiza su vida como si nunca fuera a volver."
+    },
+    {
+      "id": "question",
+      "tipo": "pregunta",
+      "rotulo": "Para la reflexión",
+      "pantalla": "¿Dices «¡Ven, Señor Jesús!», pero vives como si no fuera a volver nunca?",
+      "voz": "¿Dices: ¡Ven, Señor Jesús!, pero vives como si no fuera a volver nunca?"
+    },
+    {
+      "id": "end",
+      "tipo": "cierre",
+      "frase": [
+        "Maran atha"
+      ],
+      "lema": "Ven, Señor",
+      "dibujo": "corona-adviento",
+      "voz": "Maranatá. Ven, Señor."
+    }
+  ]
+}

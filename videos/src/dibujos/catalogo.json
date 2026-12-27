@@ -1,0 +1,18 @@
+{
+  "luz": {"alto": 420, "descripcion": "La luz irrumpe en la oscuridad"},
+  "firmamento": {"alto": 420, "descripcion": "Se separan las aguas de arriba y las de abajo"},
+  "tierra": {"alto": 420, "descripcion": "Aparece lo seco y brota la vegetación"},
+  "lumbreras": {"alto": 420, "descripcion": "El sol, la luna y las estrellas"},
+  "mar-y-cielo": {"alto": 420, "descripcion": "Peces en el agua y aves en el cielo"},
+  "ser-humano": {"alto": 420, "descripcion": "Varón y mujer, a imagen de Dios"},
+  "descanso": {"alto": 420, "descripcion": "Siete luces que se completan"},
+  "corona-adviento": {"alto": 760, "descripcion": "Corona de Adviento con la primera vela encendida"},
+  "viaje": {"alto": 760, "descripcion": "Un hombre se va de viaje y el portero queda en la puerta"},
+  "lampara": {"alto": 760, "descripcion": "Una lámpara encendida en la noche"},
+  "cielo-rasgado": {"alto": 760, "descripcion": "El cielo se abre y baja la luz"},
+  "alfarero": {"alto": 760, "descripcion": "Una vasija toma forma en el torno"},
+  "amanecer": {"alto": 760, "descripcion": "Sale el sol"},
+  "regalo": {"alto": 760, "descripcion": "Un regalo se abre y deja salir la luz"},
+  "puerta-abierta": {"alto": 760, "descripcion": "Una puerta se abre y la luz sale de la casa"},
+  "vigilias": {"alto": 760, "descripcion": "Las cuatro vigilias de la noche"}
+}

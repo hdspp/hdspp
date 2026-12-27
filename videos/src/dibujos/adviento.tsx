@@ -1,6 +1,6 @@
 import React from 'react';
 import {Easing, interpolate, random, spring, useCurrentFrame, useVideoConfig} from 'remotion';
-import {colors} from '../common/theme';
+import {colors} from '../plantilla/theme';
 
 const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 export const VW = 900;

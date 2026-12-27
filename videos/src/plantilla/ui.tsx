@@ -1,6 +1,6 @@
 import React from 'react';
 import {AbsoluteFill, interpolate, random, spring, useCurrentFrame, useVideoConfig, Easing} from 'remotion';
-import {colors, sans, serif} from './theme';
+import {colors, sans} from './theme';
 
 /** Fade the whole scene in and out at its edges. */
 export const SceneFade: React.FC<{children: React.ReactNode; fadeIn?: number; fadeOut?: number}> = ({
@@ -129,10 +129,7 @@ export const GoldRule: React.FC<{delay?: number; width?: number}> = ({delay = 0,
 };
 
 /** Small persistent footer with the topic label. */
-export const Footer: React.FC<{text?: string; bottom?: number}> = ({
-  text = 'Historia de la Salvación · Tema 1 · «En el principio»',
-  bottom = 44,
-}) => (
+export const Footer: React.FC<{text: string; bottom: number}> = ({text, bottom}) => (
   <div
     style={{
       position: 'absolute',
@@ -150,15 +147,6 @@ export const Footer: React.FC<{text?: string; bottom?: number}> = ({
     {text}
   </div>
 );
-
-export const quoteStyle: React.CSSProperties = {
-  fontFamily: serif,
-  fontSize: 60,
-  lineHeight: 1.3,
-  color: colors.ivory,
-  textAlign: 'center',
-  maxWidth: 1500,
-};
 
 function mix(a: string, b: string, t: number) {
   const pa = hex(a);
