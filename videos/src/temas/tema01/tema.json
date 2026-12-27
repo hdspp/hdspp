@@ -1,0 +1,236 @@
+{
+  "id": "tema01",
+  "titulo": "«En el principio»",
+  "pie": "Historia de la Salvación · Tema 1 · «En el principio»",
+  "formato": "horizontal",
+  "ambiente": "creacion",
+  "escenas": [
+    {
+      "id": "title",
+      "tipo": "portada",
+      "antetitulo": "Historia de la Salvación · Tema 1",
+      "subtitulo": "Parte I. De Adán a José",
+      "voz": "Historia de la Salvación. Tema uno: En el principio."
+    },
+    {
+      "id": "reading",
+      "tipo": "lectura",
+      "rotulo": "1 · Lectura bíblica",
+      "ref": "Génesis 1,1 – 2,4a",
+      "pantalla": "En el principio creó Dios los cielos y la tierra. La tierra era caos y confusión y oscuridad por encima del abismo, y un viento de Dios aleteaba por encima de las aguas.",
+      "voz": "Lectura del libro del Génesis. En el principio creó Dios los cielos y la tierra. La tierra era caos y confusión, y oscuridad por encima del abismo, y un viento de Dios aleteaba por encima de las aguas."
+    },
+    {
+      "id": "day1",
+      "tipo": "dibujo",
+      "dibujo": "luz",
+      "rotulo": "Día primero",
+      "pantalla": "Dijo Dios: «Haya luz», y hubo luz. Vio Dios que la luz estaba bien.",
+      "ref": "Gn 1,3-5",
+      "voz": "Dijo Dios: Haya luz. Y hubo luz. Vio Dios que la luz estaba bien. Y atardeció y amaneció: día primero."
+    },
+    {
+      "id": "day2",
+      "tipo": "dibujo",
+      "dibujo": "firmamento",
+      "rotulo": "Día segundo",
+      "pantalla": "Dijo Dios: «Haya un firmamento por en medio de las aguas, que las aparte unas de otras».",
+      "ref": "Gn 1,6-8",
+      "voz": "Dijo Dios: Haya un firmamento por en medio de las aguas, que las aparte unas de otras. Y atardeció y amaneció: día segundo."
+    },
+    {
+      "id": "day3",
+      "tipo": "dibujo",
+      "dibujo": "tierra",
+      "rotulo": "Día tercero",
+      "pantalla": "Déjese ver lo seco. Produzca la tierra vegetación: hierbas que den semillas y árboles frutales.",
+      "ref": "Gn 1,9-13",
+      "estrellas": false,
+      "voz": "Acumúlense las aguas, y déjese ver lo seco. Produzca la tierra vegetación: hierbas que den semillas, y árboles frutales. Día tercero."
+    },
+    {
+      "id": "day4",
+      "tipo": "dibujo",
+      "dibujo": "lumbreras",
+      "rotulo": "Día cuarto",
+      "pantalla": "Hizo Dios los dos luceros mayores, y las estrellas, para alumbrar sobre la tierra.",
+      "ref": "Gn 1,14-19",
+      "voz": "Hizo Dios los dos luceros mayores, y las estrellas, para alumbrar sobre la tierra. Día cuarto."
+    },
+    {
+      "id": "day5",
+      "tipo": "dibujo",
+      "dibujo": "mar-y-cielo",
+      "rotulo": "Día quinto",
+      "pantalla": "Bullan las aguas de animales vivientes, y aves revoloteen sobre la tierra.",
+      "ref": "Gn 1,20-23",
+      "voz": "Bullan las aguas de animales vivientes, y aves revoloteen sobre la tierra. Día quinto."
+    },
+    {
+      "id": "day6",
+      "tipo": "dibujo",
+      "dibujo": "ser-humano",
+      "rotulo": "Día sexto",
+      "pantalla": "Creó, pues, Dios al ser humano a imagen suya; macho y hembra los creó. Y todo estaba muy bien.",
+      "ref": "Gn 1,26-31",
+      "voz": "Creó, pues, Dios al ser humano a imagen suya; a imagen de Dios le creó; macho y hembra los creó. Vio Dios cuanto había hecho, y todo estaba muy bien. Día sexto."
+    },
+    {
+      "id": "day7",
+      "tipo": "dibujo",
+      "dibujo": "descanso",
+      "rotulo": "Día séptimo",
+      "pantalla": "Bendijo Dios el día séptimo y lo santificó; porque en él cesó de toda la obra creadora.",
+      "ref": "Gn 2,2-3",
+      "voz": "Y bendijo Dios el día séptimo y lo santificó, porque en él cesó Dios de toda la obra creadora que había hecho."
+    },
+    {
+      "id": "sec2",
+      "tipo": "seccion",
+      "numero": "2",
+      "pantalla": "De la tradición judía",
+      "voz": "De la tradición judía."
+    },
+    {
+      "id": "j1",
+      "tipo": "cita",
+      "rotulo": "Tradición judía",
+      "pantalla": "La Torá es el plano de la creación. Como un rey mira los planos del arquitecto, Dios miró la Torá y creó el mundo.",
+      "fuente": "Bereshit Rabá 1,1",
+      "calidez": 0.2,
+      "voz": "Dicen los sabios que la Torá es el plano de la creación. Un rey no construye su palacio a ojo: mira los planos del arquitecto. Así Dios miró la Torá, y creó el mundo."
+    },
+    {
+      "id": "j2",
+      "tipo": "cita",
+      "rotulo": "Tradición judía",
+      "pantalla": "¿Por qué la Torá empieza con la creación? Para enseñar que la tierra es de Dios, y Él la da a quien quiere.",
+      "fuente": "Rashi, sobre Gn 1,1",
+      "calidez": 0.2,
+      "voz": "Rashi se pregunta por qué la Torá empieza con la creación. Responde: para enseñar que la tierra es de Dios, y que Él la da a quien quiere."
+    },
+    {
+      "id": "j3",
+      "tipo": "cita",
+      "rotulo": "Tradición judía",
+      "pantalla": "Quien recita «Se concluyeron los cielos y la tierra» en la víspera del sábado es socio de Dios en la obra de la creación.",
+      "fuente": "Talmud, Shabat 119b",
+      "calidez": 0.2,
+      "voz": "Quien recita en la víspera del sábado: se concluyeron los cielos y la tierra, es considerado socio de Dios en la obra de la creación."
+    },
+    {
+      "id": "j4",
+      "tipo": "cita",
+      "rotulo": "Tradición judía",
+      "pantalla": "Dios creó a un solo hombre, para que nadie diga «mi padre es más grande que el tuyo». Quien salva una vida salva un mundo entero.",
+      "fuente": "Mishná, Sanedrín 4,5",
+      "calidez": 0.2,
+      "voz": "La Mishná enseña que Dios creó a un solo hombre, para que nadie pueda decir: mi padre es más grande que el tuyo. Y quien salva una vida, salva un mundo entero."
+    },
+    {
+      "id": "sec3",
+      "tipo": "seccion",
+      "numero": "3",
+      "pantalla": "Padres de la Iglesia y Magisterio",
+      "voz": "Padres de la Iglesia y Magisterio."
+    },
+    {
+      "id": "p1",
+      "tipo": "cita",
+      "rotulo": "Padres y Magisterio",
+      "pantalla": "La creación tiene un comienzo y un autor. El mundo no es eterno, ni fruto del azar: lo hizo Dios.",
+      "fuente": "San Basilio Magno · Hexamerón",
+      "calidez": 0.35,
+      "voz": "San Basilio Magno: la creación tiene un comienzo y un autor. El mundo no es eterno, ni fruto del azar: lo hizo Dios."
+    },
+    {
+      "id": "p2",
+      "tipo": "cita",
+      "rotulo": "Padres y Magisterio",
+      "pantalla": "Antes de crear no había un «antes», porque el tiempo mismo es criatura. Dios no está dentro del tiempo.",
+      "fuente": "San Agustín · Confesiones XI",
+      "calidez": 0.35,
+      "voz": "San Agustín: antes de crear no había un antes, porque el tiempo mismo es criatura. Dios no está dentro del tiempo."
+    },
+    {
+      "id": "p3",
+      "tipo": "cita",
+      "rotulo": "Padres y Magisterio",
+      "pantalla": "La gloria de Dios es el hombre viviente. Y la vida del hombre es ver a Dios.",
+      "fuente": "San Ireneo de Lyon · Contra las herejías IV,20,7",
+      "calidez": 0.35,
+      "voz": "San Ireneo de Lyon: la gloria de Dios es el hombre viviente. Y la vida del hombre es ver a Dios."
+    },
+    {
+      "id": "p4",
+      "tipo": "cita",
+      "rotulo": "Padres y Magisterio",
+      "pantalla": "La luz es lo primero que Dios llama a la existencia. La resurrección de Cristo es una nueva creación.",
+      "fuente": "Benedicto XVI · Vigilia Pascual 2012",
+      "calidez": 0.35,
+      "voz": "Benedicto dieciséis: la luz es lo primero que Dios llama a la existencia. La resurrección de Cristo es una nueva creación."
+    },
+    {
+      "id": "p5",
+      "tipo": "cita",
+      "rotulo": "Padres y Magisterio",
+      "pantalla": "La creación no es solo «naturaleza»: es un don. La creación es del orden del amor.",
+      "fuente": "Papa Francisco · Laudato si’ 77",
+      "calidez": 0.35,
+      "voz": "El Papa Francisco: la creación no es solo naturaleza; es un don. La creación es del orden del amor."
+    },
+    {
+      "id": "sec4",
+      "tipo": "seccion",
+      "numero": "4",
+      "pantalla": "Comentario e interpretación",
+      "voz": "Comentario e interpretación."
+    },
+    {
+      "id": "c1",
+      "tipo": "comentario",
+      "rotulo": "4 · Comentario",
+      "pantalla": "El primer capítulo de la Biblia no cuenta cómo funciona el cielo. Cuenta quién lo hizo y para qué.",
+      "voz": "El primer capítulo de la Biblia no cuenta cómo funciona el cielo. Cuenta quién lo hizo, y para qué."
+    },
+    {
+      "id": "c2",
+      "tipo": "comentario",
+      "rotulo": "4 · Comentario",
+      "pantalla": "Nada nace de una pelea entre dioses ni de un descuido. Todo nace de una palabra.",
+      "voz": "Nada nace de una pelea entre dioses, ni de un descuido. Todo nace de una palabra."
+    },
+    {
+      "id": "c3",
+      "tipo": "comentario",
+      "rotulo": "4 · Comentario",
+      "pantalla": "La obra de Dios no termina en un trabajo, sino en un descanso.",
+      "voz": "La obra de Dios no termina en un trabajo, sino en un descanso. El séptimo día es la cumbre de la semana."
+    },
+    {
+      "id": "c4",
+      "tipo": "comentario",
+      "rotulo": "4 · Comentario",
+      "pantalla": "Todo es don. Ser criatura no es una humillación: polvo amado, hecho para ser hijo.",
+      "voz": "Todo es don. Lo que se recibe gratis, se da gratis. Ser criatura no es una humillación, sino la verdad sobre uno mismo: polvo amado, hecho para ser hijo."
+    },
+    {
+      "id": "question",
+      "tipo": "pregunta",
+      "rotulo": "Para la reflexión",
+      "pantalla": "¿Qué dices que has ganado tú, pero todo lo recibiste como regalo?",
+      "voz": "¿Qué dices que has ganado tú, pero todo lo recibiste como regalo?"
+    },
+    {
+      "id": "end",
+      "tipo": "cierre",
+      "frase": [
+        "«Vio Dios cuanto había hecho,",
+        "y todo estaba muy bien»"
+      ],
+      "lema": "Historia de la Salvación · 130 temas",
+      "proximo": "Próximo: Tema 2 · «No es bueno que el hombre esté solo»",
+      "voz": "Vio Dios cuanto había hecho, y todo estaba muy bien."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "horizontal": {
+    "portada": {"base": 210, "espera": 40, "cola": 40},
+    "lectura": {"base": 330, "espera": 30, "cola": 40},
+    "dibujo": {"base": 225, "espera": 30, "cola": 40},
+    "seccion": {"base": 105, "espera": 20, "cola": 40},
+    "cita": {"base": 225, "espera": 20, "cola": 40},
+    "comentario": {"base": 195, "espera": 20, "cola": 40},
+    "pregunta": {"base": 330, "espera": 30, "cola": 150},
+    "cierre": {"base": 180, "espera": 25, "cola": 90}
+  },
+  "vertical": {
+    "portada": {"base": 150, "espera": 30, "cola": 45},
+    "lectura": {"base": 330, "espera": 30, "cola": 40},
+    "dibujo": {"base": 210, "espera": 25, "cola": 40},
+    "seccion": {"base": 105, "espera": 20, "cola": 40},
+    "cita": {"base": 225, "espera": 20, "cola": 40},
+    "comentario": {"base": 195, "espera": 20, "cola": 40},
+    "pregunta": {"base": 240, "espera": 30, "cola": 150},
+    "cierre": {"base": 180, "espera": 25, "cola": 100}
+  }
+}
